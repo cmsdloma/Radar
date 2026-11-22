@@ -251,13 +251,217 @@
   <div class="rn-wrap">
 
     <!-- ══════════════════════════════════════════════
-         v2.200 — Production (Latest)
+         v2.410 — Production (Latest)
     ══════════════════════════════════════════════ -->
     <div class="version-card latest">
       <div class="version-header">
-        <span class="version-number">v2.200</span>
+        <span class="version-number">v2.410</span>
         <span class="vtag vtag-prod">🚀 Production</span>
         <span class="vtag vtag-latest">✔ Latest</span>
+        <span class="version-date">22 November 2026</span>
+      </div>
+      <p class="version-build">versionCode 69 &nbsp;·&nbsp; Minimum Android 8 (API 26)</p>
+      <div class="version-body">
+        <div class="change-section">
+          <div class="change-heading"><span class="cat-dot dot-fix"></span> Bug Fixes</div>
+          <ul class="change-list">
+            <li>
+              <strong>Bluetooth devices appear in the list again</strong>
+              <span class="chip chip-fix">Fix</span>
+              <span class="note">Fixed a problem in v2.400 where nearby Bluetooth devices were not detected or added to the Bluetooth list on the Radar view, even though Bluetooth was on. Scanning now starts correctly whenever Radar is open. Radar's background Bluetooth beacon and peer connections were not affected.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════
+         v2.400 — Production
+    ══════════════════════════════════════════════ -->
+    <div class="version-card">
+      <div class="version-header">
+        <span class="version-number">v2.400</span>
+        <span class="vtag vtag-prod">🚀 Production</span>
+        <span class="version-date">19 November 2026</span>
+      </div>
+      <p class="version-build">versionCode 67 &nbsp;·&nbsp; Minimum Android 8 (API 26)</p>
+      <div class="version-body">
+        <div class="change-section">
+          <div class="change-heading"><span class="cat-dot dot-new"></span> New Features</div>
+          <ul class="change-list">
+            <li>
+              <strong>Power Saving mode</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">When Android Battery Saver is on, Radar now stretches its polling and scanning intervals to use far less power in the background.</span>
+            </li>
+            <li>
+              <strong>Search the map for anything</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Map search can now find peers, aircraft, vessels, favourites, devices, buses and places. Choose what to include with the filter checkboxes. Results appear in a floating list showing an icon, the name and the distance from you. Tap a result to pan the map to it, even when there is only one match.</span>
+            </li>
+            <li>
+              <strong>Search beyond the visible area</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Places that are not on screen can now be found through a server-side search covering Google, OpenStreetMap (Overpass) and HERE.</span>
+            </li>
+            <li>
+              <strong>Contact picker mode</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Radar no longer needs access to your whole address book. Use "Pick From Contacts" to choose just the people you want, and they are saved privately inside Radar under Radar peers. Nothing is written back to your Android contacts in this mode.</span>
+            </li>
+            <li>
+              <strong>Optional full Contacts access</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Want Radar to import all your contacts, show names for SMS senders and save edits back to Android? Tap the green "Access Contacts" button on the Contacts page. You can return to picker mode, or open Android's Contacts permission settings, from the Contacts menu at any time.</span>
+            </li>
+            <li>
+              <strong>SMS is now optional and on demand</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Radar no longer asks about SMS during setup. When you want it, tap the green "View SMS chats" button on the Chats page, or use "Enable SMS messaging" and "SMS app settings" in the Chats menu.</span>
+            </li>
+          </ul>
+        </div>
+        <div class="change-section">
+          <div class="change-heading"><span class="cat-dot dot-improve"></span> Improvements</div>
+          <ul class="change-list">
+            <li>
+              <strong>Much better battery life</strong>
+              <span class="note">Fixed heavy background battery drain. The outbound message queue no longer polls in a constant loop, and the unconditional 10-second delivery timer has been removed.</span>
+            </li>
+            <li>
+              <strong>Event-driven message delivery</strong>
+              <span class="note">The message delivery service now wakes only at real deadlines or when something changes: a peer connects, WiFi is joined, the internet becomes available or you send a message. A large message that cannot go over Bluetooth no longer holds up smaller messages queued behind it.</span>
+            </li>
+            <li>
+              <strong>Search box above the filter</strong>
+              <span class="note">The map search text box now sits above the filter list, so the keyboard no longer covers it. The filter list ends just above the keyboard and scrolls on small screens.</span>
+            </li>
+            <li>
+              <strong>Smoother search results</strong>
+              <span class="note">As soon as you start typing, the filter is replaced by a results pane of the same size, with a spinner while the server is searched. Local matches appear immediately, and editing your search cancels the previous one so only the latest results show. Each search starts with an empty box.</span>
+            </li>
+            <li>
+              <strong>Pin on the chosen result</strong>
+              <span class="note">Tapping a search result pans the map and drops the pin icon on it. Tapping elsewhere on the map removes it.</span>
+            </li>
+            <li>
+              <strong>Forgiving search matching</strong>
+              <span class="note">Search now ignores case, accents and punctuation, so "Cafe" finds "Café" and "St Pauls" finds "St. Paul's". This applies to your local data and to the OpenStreetMap place search.</span>
+            </li>
+            <li>
+              <strong>Premium free trial is now 1 week</strong>
+              <span class="note">The Premium trial offer now gives you the first week free. The trial dialog and our website say so.</span>
+            </li>
+            <li>
+              <strong>New favourites icon</strong>
+              <span class="note">Your favourites now use a location-pin icon on the map and in the menus, and a favourite's marker can be moved.</span>
+            </li>
+            <li>
+              <strong>Crowdsourced WiFi access point layers</strong>
+              <span class="note">WiFi access points on the map are split into separate layers with clearer icons. Duplicate entries in the access point lists are gone, and signal strength is kept in sync.</span>
+            </li>
+            <li>
+              <strong>Gentler first-run setup</strong>
+              <span class="note">The Contacts and SMS permission pages have been removed from initial setup, so new users reach the app with fewer prompts. Both are requested later, only when you use those features.</span>
+            </li>
+            <li>
+              <strong>Clearer blocked-permission help</strong>
+              <span class="note">If Android blocks the Contacts permission prompt, Radar now offers to open the system settings so you can allow it, instead of just reporting a denial.</span>
+            </li>
+                          <li>
+                            <strong>Feeds shown by default with a Configure button</strong>
+                            <span class="note">The Chats page now shows every feed section (Telegram, CAP, GeoJSON, KML and RSS) from the start, each with a green Configure button that jumps straight to Settings &rarr; Web Services so you can choose the feeds you want. Sections can still be collapsed.</span>
+                          </li>
+          </ul>
+        </div>
+        <div class="change-section">
+          <div class="change-heading"><span class="cat-dot dot-fix"></span> Bug Fixes</div>
+          <ul class="change-list">
+            <li>
+              <strong>Ads no longer interrupt or stall the app</strong>
+              <span class="note">Fixed a bug where a failed ad load was retried over and over, which could make the app feel sluggish or interrupt you. Ads now back off sensibly after a failure, and new users get a short ad-free period while they find their way around.</span>
+            </li>
+                          <li>
+                            <strong>Received chat bubbles now use the 3D glass look</strong>
+                            <span class="note">Incoming messages were always drawn flat. They now follow the 3D / flat setting like your sent messages, while keeping their darker colour.</span>
+                          </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════
+         v2.300 — Production
+    ══════════════════════════════════════════════ -->
+    <div class="version-card">
+      <div class="version-header">
+        <span class="version-number">v2.300</span>
+        <span class="vtag vtag-prod">🚀 Production</span>
+        <span class="version-date">16 November 2026</span>
+      </div>
+      <p class="version-build">versionCode 66 &nbsp;·&nbsp; Minimum Android 8 (API 26)</p>
+      <div class="version-body">
+        <div class="change-section">
+          <div class="change-heading"><span class="cat-dot dot-new"></span> New Features</div>
+          <ul class="change-list">
+            <li>
+              <strong>Live UK buses on the map</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">The Map view can now show buses moving in real time across the UK, using the Department for Transport's Bus Open Data service. Buses load for the area you are looking at and glide along their routes.</span>
+            </li>
+            <li>
+              <strong>Reason shown for failed messages</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">When you tap a message that failed to send, the menu now starts with a red banner explaining why it failed, so you no longer have to guess.</span>
+            </li>
+          </ul>
+        </div>
+        <div class="change-section">
+          <div class="change-heading"><span class="cat-dot dot-improve"></span> Improvements</div>
+          <ul class="change-list">
+            <li>
+              <strong>More reliable message delivery</strong>
+              <span class="note">Sending now runs from a single outbound queue instead of depending on the state of each chat. Messages are retried safely, a message that one recipient rejects no longer holds up the others, and a failure reason is remembered after a restart. This also removes spurious "No FCM token" errors and duplicate or ghost notifications.</span>
+            </li>
+            <li>
+              <strong>Test Modes for delivery channels</strong>
+              <span class="note">In the debug screen, Test Modes now has a checkbox for each delivery channel. You can switch Bluetooth, WiFi Aware, local network and internet delivery on or off inside Radar, without turning anything off on the phone.</span>
+            </li>
+            <li>
+              <strong>Consistent map icon sizes</strong>
+              <span class="note">Points of interest now use the same sizes whether they come from OpenStreetMap, Google or HERE. Places of worship, hospitals and pharmacies are larger and easier to see when zoomed out, and fire stations, vets and police have been tuned to match.</span>
+            </li>
+            <li>
+              <strong>Crime layer no longer switches on by itself</strong>
+              <span class="note">Enabling Premium still turns on all map layers, except the Statistics layers. Crime now stays off until you choose it. If you have already picked it, your choice is kept.</span>
+            </li>
+          </ul>
+        </div>
+        <div class="change-section">
+          <div class="change-heading"><span class="cat-dot dot-fix"></span> Bug Fixes</div>
+          <ul class="change-list">
+            <li>
+              <strong>Blank pictures on the Web Devices list</strong>
+              <span class="chip chip-fix">Fix</span>
+              <span class="note">Cards on the Web Devices list could show a blank picture. They now show the profile picture, or the person's initials when there isn't one.</span>
+            </li>
+            <li>
+              <strong>Delivering indicator missing</strong>
+              <span class="chip chip-fix">Fix</span>
+              <span class="note">The blue spinner for a message that is being delivered could never appear. It now shows.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════
+         v2.200 — Production
+    ══════════════════════════════════════════════ -->
+    <div class="version-card">
+      <div class="version-header">
+        <span class="version-number">v2.200</span>
+        <span class="vtag vtag-prod">🚀 Production</span>
         <span class="version-date">13 November 2026</span>
       </div>
       <p class="version-build">versionCode 65 &nbsp;·&nbsp; Minimum Android 8 (API 26)</p>

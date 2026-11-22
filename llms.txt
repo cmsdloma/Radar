@@ -73,7 +73,7 @@ Emergency and preparedness (SOS hub; core items work offline)
 
 - Android only (Google Play). Free to install; minimum Android 8.0 (API 26). Wi-Fi Aware needs compatible hardware on Android 8.0+.
 - Basic (free, with Google AdMob ads, consent requested in UK/EEA): receive messages from anyone, reply to chats, group chat, Matrix, SMS/MMS, BLE/Wi-Fi Aware/LAN/web delivery, mesh relay, SOS tools, nearby map, curated earthquake/wildfire/flood/cyclone/volcano feeds, CAP and GeoRSS feeds.
-- Premium: £1.99 per month in the UK, first month free (billing handled by Google Play, cancel any time). Only Premium is ad-free. Removes ads and adds: starting chats with new contacts, calls with non-friends, aircraft and vessel layers, wildfire hotspots, Wi-Fi access point layer, webcams, UK flood/weather warnings, UK crime and air-quality, rich POI details, full 250+ feed catalogue, custom feed URLs, CAP polygons, priority support.
+- Premium: £1.99 per month in the UK, first week free (billing handled by Google Play, cancel any time). Only Premium is ad-free. Removes ads and adds: starting chats with new contacts, calls with non-friends, aircraft and vessel layers, wildfire hotspots, Wi-Fi access point layer, webcams, UK flood/weather warnings, UK crime and air-quality, rich POI details, full 250+ feed catalogue, custom feed URLs, CAP polygons, priority support.
 - Encryption and privacy features are identical on both tiers.
 - Regional limits: some layers (flood areas, weather warnings, crime, air quality) are UK-only; emergency-number and alert-link coverage is limited to the countries listed on the emergency page. Prices are shown in GBP on the site; local Play pricing may vary.
 
