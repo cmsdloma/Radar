@@ -60,8 +60,8 @@
     @media (max-width: 900px) { .nav-links { display: none; } }
 
     /* ── Hero ── */
-    .av-hero { padding: 4rem var(--page-pad) 2.5rem; max-width: var(--max-width); margin: 0 auto; }
-    .av-hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; }
+    .av-hero { overflow-x: clip; padding: 2rem var(--page-pad) .5rem; max-width: var(--max-width); margin: 0 auto; }
+    .av-hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: start; }
     @media (max-width: 860px) { .av-hero-grid { grid-template-columns: 1fr; text-align: center; } .av-pills { justify-content: center; } }
     .av-eyebrow { display: inline-block; font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent-teal); border: 1px solid rgba(74,181,255,0.3); border-radius: 999px; padding: 0.3rem 0.9rem; margin-bottom: 1.4rem; }
     .av-hero h1 { font-size: clamp(2.1rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.1; margin: 0 0 1.2rem; letter-spacing: -0.025em; }
@@ -131,6 +131,19 @@
     .phone-camera { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); width: 11px; height: 11px; border-radius: 50%; background: #000; box-shadow: 0 0 0 1px rgba(255,255,255,0.08), inset 0 0 4px rgba(100,180,255,0.25); z-index: 10; pointer-events: none; }
     .phone-home-bar { position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); width: 36%; height: 4px; border-radius: 999px; background: rgba(255,255,255,0.28); z-index: 10; pointer-events: none; }
     .phone-body::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(140deg, rgba(255,255,255,0.04) 0%, transparent 45%); pointer-events: none; }
+    .phone-carousel { position: relative; display: flex; flex-direction: column; align-items: center; gap: .25rem; outline: none; }
+    .phone-stack { position: relative; width: 480px; max-width: 100%; height: 570px; }
+    .phone-stack .phone-wrap { --phone-w: 280px; position: absolute; top: 0; left: 50%; margin-left: -143px; transition: transform .45s ease, opacity .45s ease, filter .45s ease; transform-origin: center center; }
+    .phone-stack .phone-wrap:not(.is-active) { cursor: pointer; }
+    .phone-stack .phone-wrap img { cursor: inherit; }
+    .phone-nav { display: flex; align-items: center; gap: 1rem; }
+    .phone-arrow { position: absolute; top: 50%; margin-top: -22px; z-index: 30; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35); background: rgba(20,20,28,.75); color: #fff; font-size: 1.6rem; line-height: 1; padding: 0 0 4px; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.4); }
+    .phone-arrow-prev { left: 0; } .phone-arrow-next { right: 0; }
+    .phone-arrow:hover, .phone-arrow:focus-visible { background: rgba(60,60,80,.9); }
+    .phone-nav button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(128,128,128,.5); background: rgba(128,128,128,.15); color: inherit; font-size: 1.2rem; cursor: pointer; }
+    .phone-nav button:hover, .phone-nav button:focus-visible { background: rgba(128,128,128,.35); }
+    .phone-count { font-size: .85rem; opacity: .75; min-width: 3.5em; text-align: center; }
+    @media (max-width: 480px) { .phone-stack { width: 100%; transform: scale(.75); transform-origin: top center; margin-bottom: -150px; } }
 
     .scheme-pair { display:flex; flex-wrap:wrap; gap:1.25rem; justify-content:center; margin:1.25rem 0 .5rem; }
     .scheme-pair figure { margin:0; text-align:center; flex:0 1 220px; }
@@ -238,18 +251,87 @@
         </div>
       </div>
 
-      <div class="phone-wrap">
-        <div class="phone-body">
-          <div class="phone-screen">
-            <div class="phone-camera"></div>
-            <img class="phone-screen-img" src="images/Radar_Marine_Night_Water_1.jpg" alt="Radar marine screen" />
-            <div class="phone-home-bar"></div>
-          </div>
+      <div class="phone-carousel" id="phoneCarousel" tabindex="0" aria-label="Marine screenshots">
+        <div class="phone-stack">
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_1.jpg" alt="Radar marine screenshot 1" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_2.jpg" alt="Radar marine screenshot 2" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_3.jpg" alt="Radar marine screenshot 3" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_4.jpg" alt="Radar marine screenshot 4" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_6.jpg" alt="Radar marine screenshot 5" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_7.jpg" alt="Radar marine screenshot 6" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_8.jpg" alt="Radar marine screenshot 7" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_9.jpg" alt="Radar marine screenshot 8" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_10.jpg" alt="Radar marine screenshot 9" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_11.jpg" alt="Radar marine screenshot 10" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_12.jpg" alt="Radar marine screenshot 11" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Day_1.jpg" alt="Radar marine screenshot 12" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Day_2.jpg" alt="Radar marine screenshot 13" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Day_3.jpg" alt="Radar marine screenshot 14" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_1.jpg" alt="Radar marine screenshot 15" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_2.jpg" alt="Radar marine screenshot 16" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_3.jpg" alt="Radar marine screenshot 17" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_4.jpg" alt="Radar marine screenshot 18" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_5.jpg" alt="Radar marine screenshot 19" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_Water_1.jpg" alt="Radar marine screenshot 20" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_Water_2.jpg" alt="Radar marine screenshot 21" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_Water_3.jpg" alt="Radar marine screenshot 22" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_Water_4.jpg" alt="Radar marine screenshot 23" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_Water_5.jpg" alt="Radar marine screenshot 24" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_Water_6.jpg" alt="Radar marine screenshot 25" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_Water_7.jpg" alt="Radar marine screenshot 26" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_Water_8.jpg" alt="Radar marine screenshot 27" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <div class="phone-wrap"><div class="phone-body"><div class="phone-screen"><div class="phone-camera"></div><img class="phone-screen-img" src="screenshots/Radar_Marine_Night_Water_9.jpg" alt="Radar marine screenshot 28" loading="lazy" draggable="false" /><div class="phone-home-bar"></div></div></div></div>
+          <button type="button" class="phone-arrow phone-arrow-prev" id="phonePrev" aria-label="Previous screenshot">&#8249;</button>
+          <button type="button" class="phone-arrow phone-arrow-next" id="phoneNext" aria-label="Next screenshot">&#8250;</button>
         </div>
+        <div class="phone-nav"><span class="phone-count" id="phoneCount">1 / 28</span></div>
       </div>
     </div>
   </div>
 
+<script>
+(function () {
+  var root = document.getElementById('phoneCarousel');
+  var slides = Array.prototype.slice.call(root.querySelectorAll('.phone-wrap'));
+  var n = slides.length, cur = 0, lastWheel = 0;
+  function render() {
+    slides.forEach(function (el, i) {
+      var d = (i - cur + n) % n;           // wrap to a signed offset: negative = left, positive = right
+      if (d > n / 2) d -= n;
+      var a = Math.abs(d), hidden = a > 2;
+      el.classList.toggle('is-active', d === 0);
+      el.style.zIndex = 10 - a;
+      el.style.opacity = hidden ? 0 : 1;
+      el.style.pointerEvents = hidden ? 'none' : '';
+      el.style.filter = 'brightness(' + (1 - a * 0.22) + ')';
+      el.style.transform = 'translateX(' + (d * 90) + 'px) scale(' + (1 - a * 0.14) + ')';
+    });
+    document.getElementById('phoneCount').textContent = (cur + 1) + ' / ' + n;
+  }
+  function go(step) { cur = (cur + step + n) % n; render(); }
+  document.getElementById('phonePrev').onclick = function () { go(-1); };
+  document.getElementById('phoneNext').onclick = function () { go(1); };
+  slides.forEach(function (el, i) { el.addEventListener('click', function () { if (i !== cur) { cur = i; render(); } }); });
+  root.addEventListener('wheel', function (e) {
+    e.preventDefault();
+    var now = Date.now();
+    if (now - lastWheel < 350) return;
+    lastWheel = now;
+    go(e.deltaY > 0 ? 1 : -1);
+  }, { passive: false });
+  root.addEventListener('keydown', function (ev) {
+    if (ev.key === 'ArrowLeft') go(-1); else if (ev.key === 'ArrowRight') go(1);
+  });
+  var tx = null;
+  root.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive: true });
+  root.addEventListener('touchend', function (e) {
+    if (tx === null) return;
+    var dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1);
+  });
+  render();
+})();
+</script>
   <div class="av-wrap">
 
     <section class="av-section" id="vessels">
