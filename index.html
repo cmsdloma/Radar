@@ -484,6 +484,10 @@
     .source-card-head { position: relative; margin-bottom: 0.3rem; }
     .source-card-head h4 { font-size: 0.96rem; font-weight: 700; color: #fff; margin: 0; }
     .source-card-tag { font-size: 0.72rem; color: #fff; margin: 0 0 0.85rem; }
+    .source-tier { position: absolute; top: 0.1rem; right: 0; font-size: 0.58rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.08rem 0.5rem; border-radius: 999px; border: 1px solid rgba(255,225,107,0.45); color: #ffe16b; }
+    .source-tier--free { border-color: rgba(74,181,255,0.4); color: #4ab5ff; }
+    .tier-note { font-size: 0.78rem; color: rgba(220,228,255,0.62); margin: 1rem 0 0; }
+    .tier-note a { color: #ffe16b; }
     .source-chips { position: relative; display: flex; flex-wrap: wrap; gap: 0.4rem; }
     .source-chip {
       font-size: 0.71rem;
@@ -700,7 +704,7 @@
       "applicationCategory": "CommunicationApplication",
       "operatingSystem": "Android 8.0 and above",
       "description": "Android app combining off-grid peer-to-peer messaging (Bluetooth Low Energy and Wi-Fi Aware), nearby device discovery, privacy-focused chat with no account, and a live situational-awareness map with emergency and preparedness tools.",
-      "softwareVersion": "2.100",
+      "softwareVersion": "3.000",
       "downloadUrl": "https://play.google.com/store/apps/details?id=uk.co.daltechnology.radar",
       "installUrl": "https://play.google.com/store/apps/details?id=uk.co.daltechnology.radar",
       "publisher": { "@id": "https://www.radar-chat.app/#organization" },
@@ -728,6 +732,12 @@
         <li><a href="scenarios.html">Scenarios</a></li>
         <li><a href="emergency.html">Emergency</a></li>
         <li><a href="prepper.html">Prepper Guide</a></li>
+        <li><a href="brian.html">Brian</a></li>
+      <li><a href="aviation.html">Aviation</a></li>
+      <li><a href="drone.html">Drone</a></li>
+      <li><a href="marine.html">Marine</a></li>
+      <li><a href="wildlife.html">Wildlife</a></li>
+      <li><a href="geology.html">Geology</a></li>
         <li><a href="censorship.html">Censorship</a></li>
         <li><a href="surveillance.html">Surveillance</a></li>
         <li><a href="matrix.html">Matrix</a></li>
@@ -879,7 +889,7 @@
           Most map apps show you a blue dot. Radar's map is a live composite fed by dedicated
           tracking integrations and an ever-growing global feeds engine — pulling from official
           agencies, aviation networks, maritime trackers, and meteorological services around the
-          world, then rendering all of it as one continuously updating picture.
+          world, then rendering all of it as one continuously updating picture. Some layers are free and some are Premium; see <a href="premium.html">Basic vs Premium</a> for the full list.
         </p>
 
         <div class="data-tier-head">
@@ -899,7 +909,7 @@
 
           <div class="source-card">
             <div class="source-card-head">
-              <h4>Aircraft</h4>
+              <h4>Aircraft</h4><span class="source-tier">Premium</span>
             </div>
             <p class="source-card-tag">Live positions</p>
             <div class="source-chips">
@@ -909,7 +919,7 @@
 
           <div class="source-card">
             <div class="source-card-head">
-              <h4>Marine vessels</h4>
+              <h4>Marine vessels</h4><span class="source-tier">Premium</span>
             </div>
             <p class="source-card-tag">Live positions</p>
             <div class="source-chips">
@@ -919,7 +929,7 @@
 
           <div class="source-card">
             <div class="source-card-head">
-              <h4>Earthquakes</h4>
+              <h4>Earthquakes</h4><span class="source-tier">Premium</span>
             </div>
             <p class="source-card-tag">Real-time seismic events</p>
             <div class="source-chips">
@@ -929,7 +939,7 @@
 
           <div class="source-card">
             <div class="source-card-head">
-              <h4>Floods</h4>
+              <h4>Floods</h4><span class="source-tier">Premium</span>
             </div>
             <p class="source-card-tag">Warnings &amp; forecasts</p>
             <div class="source-chips">
@@ -940,7 +950,7 @@
 
           <div class="source-card">
             <div class="source-card-head">
-              <h4>Weather warnings</h4>
+              <h4>Weather warnings</h4><span class="source-tier">Premium</span>
             </div>
             <p class="source-card-tag">National Severe Weather Alerts</p>
             <div class="source-chips">
@@ -950,7 +960,7 @@
 
           <div class="source-card">
             <div class="source-card-head">
-              <h4>Webcams</h4>
+              <h4>Webcams</h4><span class="source-tier">Premium</span>
             </div>
             <p class="source-card-tag">Public live camera feeds</p>
             <div class="source-chips">
@@ -963,7 +973,7 @@
 
           <div class="source-card">
             <div class="source-card-head">
-              <h4>Points of interest</h4>
+              <h4>Points of interest</h4><span class="source-tier">Premium</span>
             </div>
             <p class="source-card-tag">Places, addresses &amp; access points</p>
             <div class="source-chips">
@@ -976,7 +986,7 @@
 
           <div class="source-card">
             <div class="source-card-head">
-              <h4>Road traffic</h4>
+              <h4>Road traffic</h4><span class="source-tier">Part Premium</span>
             </div>
             <p class="source-card-tag">Live congestion &amp; incidents</p>
             <div class="source-chips">
@@ -988,7 +998,7 @@
 
           <div class="source-card">
             <div class="source-card-head">
-              <h4>Internet radio</h4>
+              <h4>Internet radio</h4><span class="source-tier source-tier--free">Free</span>
             </div>
             <p class="source-card-tag">Curated global stations</p>
             <div class="source-chips">
@@ -997,6 +1007,7 @@
           </div>
 
         </div>
+        <p class="tier-note">The map layers above are part of <strong>Premium</strong>; Google Traffic is free. Aviation, drone, marine, wildlife and geology layers each have a free vs Premium list: see <a href="premium.html">Basic vs Premium</a>.</p>
       </div>
 
       <!-- TIER 2 -->
@@ -1449,8 +1460,45 @@
         <div class="hub-kicker">More on this site</div>
         <div class="hub-title">Dig deeper into Radar</div>
 
-        <!-- Use Cases group -->
+        <!-- Map layers group -->
         <div class="hub-group">
+          <div class="hub-group-label">Map Layers: Free vs Premium</div>
+          <div class="hub-grid">
+            <a class="hub-card" href="aviation.html#layers">
+              <span class="hub-icon">&#x2708;&#xFE0F;</span>
+              <span class="hub-name">Aviation</span>
+              <span class="hub-desc">Airports, airspace, NOTAMs, aircraft, navaids and obstacles, and which are free.</span>
+              <span class="hub-cta">Compare Layers &#x2192;</span>
+            </a>
+            <a class="hub-card" href="drone.html#layers">
+              <span class="hub-icon">&#x1F6F8;</span>
+              <span class="hub-name">Drone Safety</span>
+              <span class="hub-desc">No-fly zones, Remote ID detection, ground hazards and upper airspace.</span>
+              <span class="hub-cta">Compare Layers &#x2192;</span>
+            </a>
+            <a class="hub-card" href="marine.html#layers">
+              <span class="hub-icon">&#x2693;</span>
+              <span class="hub-name">Marine</span>
+              <span class="hub-desc">Seamarks, marine POIs, bathymetry, vessel tracking, forecasts and tides.</span>
+              <span class="hub-cta">Compare Layers &#x2192;</span>
+            </a>
+            <a class="hub-card" href="wildlife.html#layers">
+              <span class="hub-icon">&#x1F40D;</span>
+              <span class="hub-name">Wildlife</span>
+              <span class="hub-desc">Hazardous-animal heat maps for 240 countries, plus protected nature sites.</span>
+              <span class="hub-cta">Compare Layers &#x2192;</span>
+            </a>
+            <a class="hub-card" href="geology.html#layers">
+              <span class="hub-icon">&#x1FAA8;</span>
+              <span class="hub-name">Geology &amp; Statistics</span>
+              <span class="hub-desc">Radon, uranium, thorium, topsoil elements, coal mining and crime heat maps.</span>
+              <span class="hub-cta">Compare Layers &#x2192;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Use Cases group -->
+        <div class="hub-group" style="margin-top:1.5rem;">
           <div class="hub-group-label">Use Cases</div>
           <div class="hub-grid">
             <a class="hub-card" href="scenarios.html">
@@ -1493,7 +1541,7 @@
             <a class="hub-card amber" href="premium.html">
               <span class="hub-icon">&#x2B50;</span>
               <span class="hub-name">Basic vs Premium</span>
-              <span class="hub-desc">Side-by-side feature comparison. See what's included in Basic with no subscription, and what unlocks with Premium (£1.99/month, first week free).</span>
+              <span class="hub-desc">Side-by-side feature comparison, with a layer-by-layer list for each map page. See what's included in Basic with no subscription, and what unlocks with Premium (£1.99/month, first week free).</span>
               <span class="hub-cta">Compare Plans &#x2192;</span>
             </a>
             <a class="hub-card red" href="ios-limitations.html">

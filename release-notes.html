@@ -214,6 +214,12 @@
       <li><a href="scenarios.html">Scenarios</a></li>
       <li><a href="emergency.html">Emergency</a></li>
       <li><a href="prepper.html">Prepper Guide</a></li>
+      <li><a href="brian.html">Brian</a></li>
+      <li><a href="aviation.html">Aviation</a></li>
+      <li><a href="drone.html">Drone</a></li>
+      <li><a href="marine.html">Marine</a></li>
+      <li><a href="wildlife.html">Wildlife</a></li>
+      <li><a href="geology.html">Geology</a></li>
       <li><a href="censorship.html">Censorship</a></li>
       <li><a href="surveillance.html">Surveillance</a></li>
       <li><a href="matrix.html">Matrix</a></li>
@@ -251,13 +257,365 @@
   <div class="rn-wrap">
 
     <!-- ══════════════════════════════════════════════
-         v2.410 — Production (Latest)
+         v3.000 — Production (Latest)
     ══════════════════════════════════════════════ -->
     <div class="version-card latest">
       <div class="version-header">
-        <span class="version-number">v2.410</span>
+        <span class="version-number">v3.000</span>
         <span class="vtag vtag-prod">🚀 Production</span>
         <span class="vtag vtag-latest">✔ Latest</span>
+        <span class="version-date">6 December 2026</span>
+      </div>
+      <p class="version-build">versionCode 74 &nbsp;·&nbsp; Minimum Android 8 (API 26)</p>
+      <div class="version-body">
+        <div class="change-section">
+          <div class="change-heading"><span class="cat-dot dot-new"></span> New Features</div>
+          <ul class="change-list">
+            <li>
+              <strong>Meet Brian, your offline AI assistant</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Brian is a friendly AI chat bot that lives on your phone, so you can ask questions or just chat at any time, even with no signal. Ask him about the Radar app, situational awareness or survival, and he can use your weather, space weather, nearby places and location data to give a relevant answer. Brian finds his answers in a built-in knowledge pack drawn from the Radar website. The first time you use him, Radar offers a one-off download of his model (about 1.8 GB, so Wi-Fi is best) and the knowledge pack; after that everything runs on your device and nothing you ask is sent anywhere. Brian can make mistakes, so please don't rely on him for life-saving or medical decisions. You can delete the download at any time from the cached items page.</span>
+            </li>
+            <li>
+              <strong>Traffic enforcement cameras</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">A new Traffic enforcement cameras layer in Map Layers shows speed, average-speed and red-light cameras, plus mobile camera sites, bus-lane and other moving-traffic cameras. It combines two sources: a compact list of about 2,500 official UK partnership and council camera sites, downloaded once and kept on your device, and live OpenStreetMap data for traffic and enforcement cameras around the area you are viewing. Cameras that appear in both are shown once. Tap a camera to see its type, road, direction and speed limit where known. Please check the legality of camera warnings in the country you are driving in.</span>
+            </li>
+            <li>
+              <strong>Wildlife hazard heat maps</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">A new Wildlife group in Map Layers shows where hazardous animals have been recorded, as red hotspots you can zoom right in on, for example adders in Cannock Chase. Radar works out your country from GPS and builds the list for it, grouped into families such as Snakes, Spiders, Cattle and Rodents, each with a count and its own emoji icon. Very widespread species are left out because a map would not help you avoid them. Zoom in to a hotspot and tap its marker to see every detail recorded for that point in a new frosted-glass dialog.</span>
+            </li>
+            <li>
+              <strong>Offline Layers</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Settings → Maps has a new Offline Layers section. "Choose layers" reuses the Map Layers dialog to keep layers on your device for use with no signal: the Wildlife layers, Aviation and Drone safety data, Marine depth layers, and the UK Statistics layers (crime, radon, uranium, thorium, geology and more). Anything you view is kept automatically and appears ticked; un-tick a layer to delete it, and tick it again to download it afresh. Live layers fed by servers are not included.</span>
+            </li>
+            <li>
+              <strong>Offline locations for trips</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">"Choose locations" lets you download map data for somewhere other than where you are, such as a holiday destination. Add a place on a full-screen map: tap to place a circle covering 95% of the screen width, pan and zoom to fit it, then tap DONE. The place is saved with its name, coordinates and radius. Press OK in the list to download new places and delete the data for any you removed.</span>
+            </li>
+            <li>
+              <strong>Data credits for every provider</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Each map data provider now has a credits dialog, so you can see where the information comes from.</span>
+            </li>
+            <li>
+              <strong>Map Layers tidy-up</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">UK-only layers are now named with a "UK" prefix and sit in alphabetical order. "Toggle all" at the bottom of Map Layers no longer switches on the Drone safety and Aviation groups, which you now choose deliberately.</span>
+              </li>
+              <li>
+              <strong>Free and Premium map layers</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Airports, drone no-fly zones, drone detection, depth (bathymetry), Wildlife, SSSI and the UK Statistics layers (crime, radon, geology and more) are free. Live and paid-data layers such as Aircraft, NOTAMs, upper airspace, ships, seamarks, weather warnings, earthquakes, floods and webcams need Premium, as does keeping those layers offline. Premium layers show a yellow padlock. The Aviation, Drone, Marine, Wildlife and Geology pages on the website each have a layer-by-layer Basic vs Premium table.</span>
+            </li>
+            <li>
+              <strong>Use Radar without location permission</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Location is no longer required to get started. If you decline it, Radar carries on in a limited mode: Bluetooth devices, drones and local network devices still work, and the features that need your position are hidden until you allow location. A "Permissions" button on the Radar view and a periodic reminder take you back to the location permission cards whenever you change your mind.</span>
+            </li>
+            <li>
+              <strong>Simpler setup</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Contacts and SMS permissions are now requested only when you first use those features, so setup is shorter.</span>
+            </li>
+            <li>
+              <strong>More permission controls in Security settings</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">"Re-request Permissions" no longer repeats the profile page, and new "Android permissions" and "Revoke permissions" buttons open Radar's system permissions page or revoke what Radar holds (Android 13 and later).</span>
+            </li>
+                          <li>
+                            <strong>Marine POIs and OpenSeaMap layers</strong>
+                            <span class="chip chip-new">New</span>
+                            <span class="note">A new OpenSeaMap seamark overlay and a "Marine POIs" layer show lights, buoys, beacons, harbours, marinas, anchorages, boatyards and offshore platforms. Marks stay visible when zoomed out to about zoom level 7, tapping one identifies it, and major lights show their characteristic (for example "Fl(2) W 10s 12m 5M") from zoom level 10. Each type has its own clear, transparent pictogram, including a flame for gas fields and a barrel for oil fields.</span>
+                          </li>
+                          <li>
+                            <strong>Navigation layers on the map</strong>
+                            <span class="chip chip-new">New</span>
+                            <span class="note">A new Navigation section in Map Layers adds magnetic pole markers, degrees/decimal-minutes or full degrees/minutes/seconds coordinates, and nautical-mile units (now chosen via Settings → Appearance → Distance Unit). A bearing &amp; distance tool shows true and magnetic bearings, reverse bearing and journey time, and you can set, move or delete a destination marker.</span>
+                          </li>
+                          <li>
+                            <strong>Geographic (true) north</strong>
+                            <span class="chip chip-new">New</span>
+                            <span class="note">The Radar compass points, the heading and the Compass page can show true north when location is available. This is on by default and can be switched off in Settings → Appearance.</span>
+                          </li>
+                          <li>
+                            <strong>Richer Compass page</strong>
+                            <span class="chip chip-new">New</span>
+                            <span class="note">Compass data is now in scrolling cards, with tap-to-switch units, your elevation and the destination's elevation, inclination, declination, course over ground, a blue destination arrow and a blue destination line on the ring. The compass ring also works without location permission.</span>
+                          </li>
+                          <li>
+                            <strong>Map colour schemes: Radar, Marine, Aviator and Google</strong>
+                            <span class="chip chip-new">New</span>
+                            <span class="note">Settings → Maps now offers four map colour schemes, each with matching light and dark versions that follow the app's light/dark toggle. Each card previews both versions. Marine and Aviator also set a sensible default zoom, and choosing either opens Radar on the Map view. Switching back to Radar restores the Radar start view and turns off the lat/long grid, Seamarks, Marine POIs, Ships and Aircraft.</span>
+                          </li>
+                          <li>
+                            <strong>"What kind of user are you?"</strong>
+                            <span class="chip chip-new">New</span>
+                            <span class="note">Setup (and a one-off prompt for existing users) asks whether you are a Casual user, a Mariner or an Aviator, then picks the map scheme, default zoom, layers and navigation options to suit. Premium layers such as Ships, Aircraft and Weather warnings are only switched on for Premium users. A new "Switch user type" button on Settings → Maps shows the question again at any time.</span>
+                          </li>
+                          <li>
+                            <strong>Nautical distance unit</strong>
+                            <span class="chip chip-new">New</span>
+                            <span class="note">Settings → Appearance → Distance Unit now has Metric, Imperial and Nautical. Nautical shows nautical miles and knots everywhere, replacing the separate "Nautical units" switch in Map Layers (existing users are moved across automatically). The compass destination-distance tap now cycles through all three.</span>
+                          </li>
+                          <li>
+                            <strong>Wind turbines and shipwrecks on the marine map</strong>
+                            <span class="chip chip-new">New</span>
+                            <span class="note">Offshore wind turbines now appear as Marine POIs with their own outlined icon, and shipwrecks use a new icon. Both stay visible when you zoom in past the point where the OpenSeaMap tiles draw their own symbols, and the map marker always matches the icon in the info dialog.</span>
+                          </li>
+                          <li>
+                            <strong>Sunrise and sunset on the forecast</strong>
+                            <span class="chip chip-new">New</span>
+                            <span class="note">Each day on the Weather Forecast page shows sunrise and sunset times for your location, calculated on the device so they work offline.</span>
+                          </li>
+                          <li>
+                            <strong>Richer emergency place details</strong>
+                            <span class="chip chip-new">New</span>
+                            <span class="note">Hospitals, pharmacies and GPs on the Emergency page now show a website link and extra details, merged from several sources. A debug option forces a refresh of emergency places.</span>
+                          </li>
+                                                      <li>
+                                                        <strong>Drone safety layers</strong>
+                                                        <span class="chip chip-new">New</span>
+                                                        <span class="note">A new Drone safety group in Map Layers shades no-fly zones in red (flight restricted) and yellow (increased risk), each with an icon at its centre when you zoom in. Further switches add upper airspace, live NOTAMs, and obstacles, hang-gliding sites and RC airfields. Ground hazards each have their own switch: railways, motorways, power lines, pylons, power stations, prisons, schools, parks and military sites.</span>
+                                                      </li>
+                                                      <li>
+                                                        <strong>Aviation layers</strong>
+                                                        <span class="chip chip-new">New</span>
+                                                        <span class="note">A new Aviation group in Map Layers shows airspace by type (prohibited, TFR, CTR, TMA, temporary, radio, military routes, VFR sectors, airways, regions, recreational and special rules) plus navaids, reporting points, obstacles, thermal hotspots, hang-gliding sites and RC airfields, and live NOTAMs. Airports and airfields (including disused ones, heliports, gliding, ultralight and seaplane sites) have their own switch and icons. Everything is off until you turn it on.</span>
+                                                      </li>
+                                                      <li>
+                                                        <strong>Wildlife sites (SSSI)</strong>
+                                                        <span class="chip chip-new">New</span>
+                                                        <span class="note">A new layer outlines Sites of Special Scientific Interest in England, handy for planning where not to fly.</span>
+                                                      </li>
+                                                      <li>
+                                                        <strong>Seabed charts</strong>
+                                                        <span class="chip chip-new">New</span>
+                                                        <span class="note">New EMODnet and GEBCO bathymetry layers show seabed depth in a chart style.</span>
+                                                      </li>
+                                                      <li>
+                                                        <strong>Layer icons</strong>
+                                                        <span class="chip chip-new">New</span>
+                                                        <span class="note">Every layer in the Map Layers list, and its markers on the map, now has its own icon. The Wi-Fi Aware and Wi-Fi Direct icons have also been redrawn, and the Wi-Fi Aware icon adapts to dark mode in Settings.</span>
+                                                      </li>
+            <li>
+              <strong>Child-safety age rule</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Adults (18 or over) can no longer start a chat, call or broadcast with someone under 18, and an adult whose age isn't set can't contact a minor or another person with no age. The check happens automatically on the receiving device: the request is declined and the sender sees a "rejected" message. If a request is declined because your age isn't set, you are told so. Minors can contact anyone, group chats are exempt, and people you have chatted with before or have marked as a Friend are exempt. The age is the one each person declares in their profile, so it relies on honest entry.</span>
+            </li>
+            <li>
+              <strong>Contact tiers, with Friend and Unfriend</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">Every peer is now one of three tiers: encountered (seen in range), contact (someone you have interacted with, shown in Contacts) or friend. Friend is always your own explicit choice: use the new Friend / Unfriend button on the contact card. Friends are trusted, so a parent who is a friend can always reach their child. Accepting a chat or call only makes someone a contact, never a friend. Deleting or blocking someone returns them to encountered, and you can't befriend a blocked person. Existing contacts and friends are carried over automatically when you update.</span>
+            </li>
+            <li>
+              <strong>Messages wait for you to accept the chat</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">If someone you have no chat with sends you a message, it is held out of sight and you are asked "Accept chat request?". No notification, badge or chat-list entry appears until you accept; then the chat opens with the messages already in it. If you decline or block, the held messages are deleted.</span>
+            </li>
+            <li>
+              <strong>"Chat request rejected" can take you to your profile</strong>
+              <span class="chip chip-new">New</span>
+              <span class="note">When a chat request is declined because of the age rule, the dialog now offers a green EDIT PROFILE button that opens My Profile, and a red NOT NOW button that closes it. The text now simply says "A message".</span>
+            </li>
+          </ul>
+        </div>
+        <div class="change-section">
+                        <div class="change-heading"><span class="cat-dot dot-improve"></span> Improvements</div>
+                        <ul class="change-list">
+                          <li>
+                            <strong>Consistent permission prompts</strong>
+                            <span class="note">Permission and radio reminders are consolidated into one consistent style, with a "don't show again" option, a profile-name reminder, and a close (X) button in the top-right corner.</span>
+                          </li>
+                          <li>
+                            <strong>Close button on more dialogs</strong>
+                            <span class="note">Dialogs that lacked a close (X) button now get one in the top-right corner.</span>
+                          </li>
+                          <li>
+                            <strong>Clearer device lists</strong>
+                            <span class="note">New neon icons for device lists, and Network Devices cards now show each value on its own line under its label.</span>
+                          </li>
+                          <li>
+                            <strong>Easier map taps</strong>
+                            <span class="note">Tapping near crowdsourced Wi-Fi access points and the destination marker is more precise, so ordinary map taps are no longer swallowed.</span>
+                          </li>
+                          <li>
+                            <strong>Readable map status text in light mode</strong>
+                            <span class="note">The viewport and zoom line along the bottom of the map is now black with a white outline in light mode and white with a black outline in dark mode.</span>
+                          </li>
+                          <li>
+                            <strong>Simpler harbour marker</strong>
+                            <span class="note">Harbours on the marine map now use just the anchor icon instead of an extra grey dock symbol.</span>
+                          </li>
+                          <li>
+                            <strong>Upper-case button captions</strong>
+                            <span class="note">Every button in the app now uses upper-case captions.</span>
+                          </li>
+                          <li>
+                            <strong>Clearer layer groups</strong>
+                            <span class="note">The Drone safety and Aviation checkboxes show a third "some selected" state when only some of their sub-layers are on. Obstacles, hang-gliding sites and RC airfields appear in both groups and now share one setting, so ticking or unticking one updates the other immediately. "Toggle all" now covers every group.</span>
+                          </li>
+                          <li>
+                            <strong>Clearer Settings → Maps</strong>
+                            <span class="note">"Switch user type" now sits at the top of the page with a short explanation (it also sets the default layers), followed by a divider and the "Map color scheme" cards with their own intro text.</span>
+                          </li>
+                          <li>
+                            <strong>Readable "Don't nag again" option in light mode</strong>
+                            <span class="note">The "Don't nag again in this session" line on permission and radio reminders is now dark and easy to read in light mode.</span>
+                          </li>
+                          <li>
+                            <strong>Simpler chat request dialog</strong>
+                            <span class="note">The incoming chat request now shows just the person's picture, display name and age/gender (for example "23/f") with the question "Accept chat request?". The long explanations of the buttons have gone.</span>
+                          </li>
+                          <li>
+                            <strong>Calls follow the same safety rules</strong>
+                            <span class="note">Incoming calls are checked against the age rule too. A blocked call shows the caller a "Call rejected" message, and you are told if a call was rejected because your age isn't set.</span>
+                          </li>
+                          <li>
+                            <strong>Redesigned contact card</strong>
+                            <span class="note">The action buttons are now three tidy rows of four, and the Friend button has a new icon: a person with two plus signs. The gender and age badge now sits on the bottom-right corner of the profile picture instead of floating in the corner.</span>
+                          </li>
+                          <li>
+                            <strong>Radar peers first in device lists</strong>
+                            <span class="note">Radar peers now appear at the top of the Network, Bluetooth and Wi-Fi lists, and in All Devices network devices come first, with Radar devices first within them. Your chosen sort order still applies inside each group, and network devices count as distance 0.</span>
+                          </li>
+                          <li>
+                            <strong>Chat request progress bar</strong>
+                            <span class="note">The "chat request sent" dialog now shows a smooth neon-green bar that sweeps across and repeats, in place of the old progress indicator.</span>
+                          </li>
+                          <li>
+                            <strong>Profile pictures in the Web Devices list</strong>
+                            <span class="note">Profile pictures of people on the Web Devices list are now fetched automatically, and the list refreshes when they arrive, so you no longer need to tap a person to see their photo.</span>
+                          </li>
+                          <li>
+                            <strong>More reliable web relay</strong>
+                            <span class="note">Failed web requests now retry at slightly different times so busy devices don't all retry together, and the relay server handles simultaneous messages without blocking, recovering any that were delayed.</span>
+                          </li>
+                        </ul>
+                      </div>
+                      <div class="change-section">
+          <div class="change-heading"><span class="cat-dot dot-fix"></span> Bug Fixes</div>
+          <ul class="change-list">
+            <li>
+              <strong>Sharper depth map when zooming in</strong>
+              <span class="chip chip-fix">Fix</span>
+              <span class="note">In Europe, the detailed 100 m depth layer now takes over from zoom level 8, instead of the coarser world layer staying on screen until the picture became blocky.</span>
+            </li>
+            <li>
+              <strong>Oil and gas platforms stay visible longer</strong>
+              <span class="chip chip-fix">Fix</span>
+              <span class="note">Offshore oil and gas platforms now remain on the map until about zoom level 7 instead of vanishing at zoom level 9.</span>
+            </li>
+            <li>
+              <strong>Premium upgrade reminder timing</strong>
+              <span class="chip chip-fix">Fix</span>
+              <span class="note">Leaving the Premium upgrade dialog open for a long time no longer shortens the wait until the next reminder.</span>
+            </li>
+            <li>
+              <strong>Review request buttons no longer wrap</strong>
+              <span class="chip chip-fix">Fix</span>
+              <span class="note">The two buttons on the review request are now stacked at full width, with "Leave review" at the bottom, so their labels no longer break mid-word.</span>
+            </li>
+            <li>
+              <strong>"What kind of user are you?" dialog fixed in light mode</strong>
+              <span class="chip chip-fix">Fix</span>
+              <span class="note">The dialog no longer shows square white corners behind its rounded edge, and the user-type descriptions now fit their cards instead of being cut off at the bottom.</span>
+            </li>
+            <li>
+              <strong>Friendly names instead of ID fragments</strong>
+              <span class="chip chip-fix">Fix</span>
+              <span class="note">The "is typing" indicator, closed-app notifications, call alerts, contact cards and the blocked-users list now show the contact's display name (or their generated name, such as "Smoky Dragon") instead of a fragment of their ID.</span>
+            </li>
+            <li>
+              <strong>Smaller chat messages</strong>
+              <span class="chip chip-fix">Fix</span>
+              <span class="note">Messages no longer repeat your full profile (name, gender, age) every time, and your exact date of birth is never sent. Your details are shared once when a chat starts.</span>
+            </li>
+            <li>
+                            <strong>Marine light/dark toggle keeps its colour scheme</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">Toggling light and dark on the map no longer drops into a different colour scheme, and the map type is now restored reliably after a refresh.</span>
+                          </li>
+                          <li>
+                            <strong>Only one close (X) on info dialogs</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">Dialogs such as harbour POIs no longer show two close buttons; the larger X stays in the top-right corner.</span>
+                          </li>
+                          <li>
+                            <strong>Network list works with Android 17's local-network permission</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">Fixed an empty Network Devices list when the local network permission was missing.</span>
+                          </li>
+                          <li>
+                            <strong>Setup wizard no longer reappears after revoking permissions</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">Revoking all permissions no longer sends you back through the setup wizard.</span>
+                          </li>
+                          <li>
+                            <strong>Stuck "Waiting on server" requests</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">Map data requests that were pending for more than 5 minutes are now cancelled automatically instead of lingering for hours.</span>
+                          </li>
+                          <li>
+              <strong>Wi-Fi Aware no longer asks for location on Android 13+</strong>
+              <span class="chip chip-fix">Fix</span>
+              <span class="note">The Wi-Fi Aware permission card now requests only the nearby Wi-Fi devices permission, avoiding a duplicate location prompt.</span>
+            </li>
+                          <li>
+                            <strong>Map opens in the wrong colour after changing the scheme</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">After changing the map colour scheme in Settings, the map no longer opens in light mode when the app is dark, so the light/dark toggle works on the first tap.</span>
+                          </li>
+                          <li>
+                            <strong>Aviation layers appearing when none were selected</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">Airspace, navaids and reporting points no longer switch themselves on for new installs, and "Toggle all" now switches off every layer group.</span>
+                          </li>
+                          <li>
+                            <strong>Incoming calls now show Accept and Decline</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">On Android 12 and later an incoming call could ring with nothing to tap. If Radar is open, the call screen now appears straight away; otherwise a notification with Accept and Decline buttons is shown.</span>
+                          </li>
+                          <li>
+                            <strong>Chat request dialogs close when answered from the notification</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">Tapping Accept or Decline on the chat-request notification now also closes the chat-request dialogs on both the sender's and the receiver's phone.</span>
+                          </li>
+                          <li>
+                            <strong>Slow delivery when direct routes are unavailable</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">A message could wait 30 seconds or more because slow attempts to reach an out-of-range peer used up all the delivery threads, delaying the web relay. Every delivery route now starts immediately and the fastest one wins.</span>
+                            </li>
+                            <li>
+                            <strong>Wi-Fi access points shown with the Radar icon</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">In the All Detected list, Wi-Fi access points now show their Wi-Fi icon instead of the Radar peer icon.</span>
+                            </li>
+                                        <li>
+                            <strong>Messages silently dropped after deleting a chat</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">After a chat was deleted on one phone, later messages from the other could be silently dropped. Both sides are now told when a request is declined, and delivery recovers.</span>
+                          </li>
+                          <li>
+                            <strong>Web relay database deadlocks and stuck resends</strong>
+                            <span class="chip chip-fix">Fix</span>
+                            <span class="note">Fixed a rare server deadlock when two web-relay messages crossed, and resending a message that never arrived now works reliably.</span>
+                          </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════
+         v2.410 — Production
+    ══════════════════════════════════════════════ -->
+    <div class="version-card">
+      <div class="version-header">
+        <span class="version-number">v2.410</span>
+        <span class="vtag vtag-prod">🚀 Production</span>
         <span class="version-date">22 November 2026</span>
       </div>
       <p class="version-build">versionCode 69 &nbsp;·&nbsp; Minimum Android 8 (API 26)</p>
@@ -1374,9 +1732,9 @@
               <span class="note">Tapping a new-message notification now opens that chat instead of staying on the home screen.</span>
             </li>
             <li>
-              <strong>App not responding when sending winks or messages</strong>
+              <strong>App not responding when sending messages</strong>
               <span class="chip chip-critical">Critical</span>
-              <span class="note">Fixed hangs (ANRs) when sending a wink or a chat message, and when a message arrives in an open chat. Several voice/video-call native crashes were also addressed.</span>
+              <span class="note">Fixed hangs (ANRs) when sending a chat message, and when a message arrives in an open chat. Several voice/video-call native crashes were also addressed.</span>
             </li>
             <li>
               <strong>Contacts page empty without Contacts permission</strong>
@@ -1773,11 +2131,6 @@
               <strong>Offline "nearby peers" via a geographic overlay (GeoDHT)</strong>
               <span class="chip chip-new">New</span>
               <span class="note">The "who's near me?" feature now keeps working when the server is down. Each device publishes a signed presence record (location, address) across a ladder of quadtree map cells covering ~100&nbsp;m up to a 500&nbsp;km ceiling. When the authoritative server can't be reached, Radar walks this geographic overlay, gathers nearby candidates, ranks them by true great-circle distance, and returns the closest peers. The server stays authoritative when it's available — the GeoDHT is a fallback that's kept warm in the background.</span>
-            </li>
-            <li>
-              <strong>Winks — a one-tap "😉" nudge</strong>
-              <span class="chip chip-new">New</span>
-              <span class="note">You can now send a lightweight wink to a Radar peer straight from their contact card, without going through the chat-request handshake. When a wink arrives from someone you don't yet have a chat with, a dialog shows their profile (photo, age, gender) with four choices: <strong>Start chat</strong>, <strong>Wink back</strong>, <strong>Block</strong>, or <strong>Dismiss</strong>. Winks are delivered only over the Radar network (never SMS) and are end-to-end encrypted whenever a peer key is available.</span>
             </li>
           </ul>
         </div>

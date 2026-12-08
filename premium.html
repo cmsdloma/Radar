@@ -139,6 +139,9 @@
 
     .cell-free    { background: rgba(255,255,255,0.02); border-left: 1px solid var(--border-subtle); text-align: center; }
     .cell-premium { background: rgba(255,225,107,0.04); border-left: 1px solid rgba(255,225,107,0.12); text-align: center; }
+    .cell-compare { text-align: center; border-left: 1px solid var(--border-subtle); background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,225,107,0.04)); }
+    .compare-btn { display: inline-block; padding: 0.32rem 1rem; border-radius: 999px; border: 1px solid rgba(74,181,255,0.45); background: rgba(74,181,255,0.1); color: var(--accent-teal); font-size: 0.78rem; font-weight: 700; white-space: nowrap; transition: background 0.18s, border-color 0.18s; }
+    .compare-btn:hover { background: rgba(74,181,255,0.22); border-color: var(--accent-teal); }
 
     /* ── Icons ── */
     .tick   { color: var(--accent-teal);  font-size: 1.1rem; font-weight: 700; }
@@ -266,6 +269,12 @@
       <li><a href="scenarios.html">Scenarios</a></li>
       <li><a href="emergency.html">Emergency</a></li>
       <li><a href="prepper.html">Prepper Guide</a></li>
+      <li><a href="brian.html">Brian</a></li>
+      <li><a href="aviation.html">Aviation</a></li>
+      <li><a href="drone.html">Drone</a></li>
+      <li><a href="marine.html">Marine</a></li>
+      <li><a href="wildlife.html">Wildlife</a></li>
+      <li><a href="geology.html">Geology</a></li>
       <li><a href="censorship.html">Censorship</a></li>
       <li><a href="surveillance.html">Surveillance</a></li>
       <li><a href="matrix.html">Matrix</a></li>
@@ -470,7 +479,7 @@
           <td class="cell-premium"><span class="tick">✔</span> <span class="premium-badge">Rich details</span></td>
         </tr>
         <tr class="feature-row" data-common="false">
-          <td class="feature-name">Live aircraft on map<small>Real-time flight positions</small></td>
+          <td class="feature-name">Live aircraft on map<small>Real-time flight positions. <a href="aviation.html#layers">See all aviation layers</a></small></td>
           <td class="cell-free"><span class="cross">✕</span></td>
           <td class="cell-premium"><span class="tick">✔</span> <span class="premium-badge">Premium</span></td>
         </tr>
@@ -480,7 +489,7 @@
           <td class="cell-premium"><span class="tick">✔</span> <span class="premium-badge">Premium</span></td>
         </tr>
         <tr class="feature-row" data-common="false">
-          <td class="feature-name">Live vessels on map (AIS)<small>Real-time ship and boat positions</small></td>
+          <td class="feature-name">Live vessels on map (AIS)<small>Real-time ship and boat positions. <a href="marine.html#layers">See all marine layers</a></small></td>
           <td class="cell-free"><span class="cross">✕</span></td>
           <td class="cell-premium"><span class="tick">✔</span> <span class="premium-badge">Premium</span></td>
         </tr>
@@ -504,15 +513,35 @@
           <td class="cell-free"><span class="cross">✕</span></td>
           <td class="cell-premium"><span class="tick">✔</span> <span class="premium-badge">Premium</span></td>
         </tr>
-        <tr class="feature-row" data-common="false">
-          <td class="feature-name">UK crime data<small>UK only — recorded crime data shown on the map</small></td>
-          <td class="cell-free"><span class="cross">✕</span></td>
-          <td class="cell-premium"><span class="tick">✔</span> <span class="premium-badge">Premium</span></td>
+        <tr class="feature-row" data-common="true">
+          <td class="feature-name">UK crime data<small>UK only — recorded crime data shown on the map. <a href="geology.html#layers">See all geology &amp; statistics layers</a></small></td>
+          <td class="cell-free"><span class="tick">✔</span></td>
+          <td class="cell-premium"><span class="tick">✔</span></td>
         </tr>
         <tr class="feature-row" data-common="false">
           <td class="feature-name">UK air pollution data<small>UK only — local air-quality readings on the map</small></td>
           <td class="cell-free"><span class="cross">✕</span></td>
           <td class="cell-premium"><span class="tick">✔</span> <span class="premium-badge">Premium</span></td>
+        </tr>
+        <tr class="feature-row" data-common="false">
+          <td class="feature-name">Aviation layers<small>Airports, airspace, NOTAMs, aircraft, navaids and more</small></td>
+          <td class="cell-compare" colspan="2"><a class="compare-btn" href="aviation.html#layers">Compare &rarr;</a></td>
+        </tr>
+        <tr class="feature-row" data-common="false">
+          <td class="feature-name">Drone safety layers<small>No-fly zones, detected drones, ground hazards, upper airspace</small></td>
+          <td class="cell-compare" colspan="2"><a class="compare-btn" href="drone.html#layers">Compare &rarr;</a></td>
+        </tr>
+        <tr class="feature-row" data-common="false">
+          <td class="feature-name">Marine layers<small>Seamarks, marine POIs, bathymetry, vessels, forecast &amp; tides</small></td>
+          <td class="cell-compare" colspan="2"><a class="compare-btn" href="marine.html#layers">Compare &rarr;</a></td>
+        </tr>
+        <tr class="feature-row" data-common="false">
+          <td class="feature-name">Wildlife layers<small>Hazardous-animal heat maps and protected nature sites</small></td>
+          <td class="cell-compare" colspan="2"><a class="compare-btn" href="wildlife.html#layers">Compare &rarr;</a></td>
+        </tr>
+        <tr class="feature-row" data-common="false">
+          <td class="feature-name">Geology &amp; statistics layers<small>Radon, uranium, thorium, topsoil elements, coal mining, crime</small></td>
+          <td class="cell-compare" colspan="2"><a class="compare-btn" href="geology.html#layers">Compare &rarr;</a></td>
         </tr>
 
         <!-- ── PRIVACY & SECURITY ── -->
